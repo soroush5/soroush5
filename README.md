@@ -33,6 +33,7 @@ Some projects where my PRs got merged:
 | [design-system-react](https://github.com/cfpb/design-system-react) | Tabs keyboard, TextInput ref (2 merged) |
 | [FormSG](https://github.com/opengovsg/FormSG) | UEN year validation (1 merged) |
 | [isomer](https://github.com/opengovsg/isomer) | Studio save error feedback (1 merged) |
+| [Finna / NDL-VuFind2](https://github.com/NatLibFi/NDL-VuFind2) | Advanced search year range (1 merged) |
 
 <details>
 <summary>Full list</summary>
@@ -145,7 +146,7 @@ Some projects where my PRs got merged:
 
 | Merged upstream PRs | Repos with merges | Languages I ship |
 |:---:|:---:|:---:|
-| 47 | 13 | TypeScript, Python, JavaScript |
+| 48 | 14 | TypeScript, Python, JavaScript, PHP |
 
 [![streak](https://streak-stats.demolab.com?user=soroush5&hide_border=true)](https://github.com/soroush5)
 
