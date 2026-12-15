@@ -14,6 +14,8 @@ with a test.
 It finds Persian or Arabic text on a page and switches it to right-to-left with the Vazirmatn font.
 Handy on chat apps, X and any page that mixes Persian and English.
 
+[DCP](https://github.com/sefiddev/dcp): the protocol behind Sefid, my shopping assistant. The assistant can search a store, fill a cart and place the order, and the store can call it back later: the parcel shipped, the book is back in stock. Built on MCP. SDKs in Go, TypeScript and PHP.
+
 ## Contributions
 
 Some projects where my PRs got merged:
