@@ -23,7 +23,7 @@ Some projects where my PRs got merged:
 | Project | Area |
 |---|---|
 | [Finna / NDL-VuFind2](https://github.com/NatLibFi/NDL-VuFind2) | Advanced search year range, record page links ([2 merged](https://github.com/NatLibFi/NDL-VuFind2/pulls?q=is%3Apr+is%3Amerged+author%3Asoroush5)) |
-| [Annif](https://github.com/NatLibFi/Annif) | Vocabulary update, subject index ([1 merged](https://github.com/NatLibFi/Annif/pulls?q=is%3Apr+is%3Amerged+author%3Asoroush5)) |
+| [Annif](https://github.com/NatLibFi/Annif) | Vocabulary update, tfidf evaluation ([2 merged](https://github.com/NatLibFi/Annif/pulls?q=is%3Apr+is%3Amerged+author%3Asoroush5)) |
 | [woocommerce](https://github.com/woocommerce/woocommerce) | Receipts, order confirmation, cart cache ([3 merged](https://github.com/woocommerce/woocommerce/pulls?q=is%3Apr+is%3Amerged+author%3Asoroush5)) |
 | [data.gov](https://github.com/GSA/data.gov) | Metrics CSV encoding ([1 merged](https://github.com/GSA/data.gov/pulls?q=is%3Apr+is%3Amerged+author%3Asoroush5)) |
 | [design-system-react](https://github.com/cfpb/design-system-react) | Tabs keyboard, TextInput ref ([2 merged](https://github.com/cfpb/design-system-react/pulls?q=is%3Apr+is%3Amerged+author%3Asoroush5)) |
@@ -58,7 +58,7 @@ Some projects where my PRs got merged:
 
 | Merged upstream PRs | Repos with merges | Languages I ship |
 |:---:|:---:|:---:|
-| 50 | 15 | TypeScript, Python, JavaScript, PHP |
+| 51 | 15 | TypeScript, Python, JavaScript, PHP |
 
 [![streak](https://streak-stats.demolab.com?user=soroush5&hide_border=true)](https://github.com/soroush5)
 
